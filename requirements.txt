@@ -1,0 +1,13 @@
+# Install a CUDA-enabled PyTorch build first, then FlashAttention 2 (see README).
+torch==2.5.1
+transformers==4.43.0
+accelerate==1.10.1
+numpy>=1.26,<2
+scipy
+einops>=0.7
+networkx
+tqdm
+plyfile
+mapbox-earcut
+tensorboard
+trimesh
