@@ -1,6 +1,6 @@
 # PolyBuilding
 
-PolyBuilding contains the core PolyAnything model for reconstructing polygonal buildings from oriented point clouds. A plane-aware encoder combines point features with optional plane priors. An autoregressive decoder generates polygon rings directly, including shared vertices. The default training configuration uses the BuildingWorld Calgary split.
+PolyBuilding contains the core PolyAnything model for reconstructing polygonal buildings from oriented point clouds. A plane-aware encoder combines point features with optional plane priors. An autoregressive decoder generates polygon rings directly, including shared vertices.
 
 ## Quick start
 
